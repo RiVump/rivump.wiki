@@ -33,7 +33,7 @@
 		> /vendor/ <br />
 		> composer.lock
 3. Подключите kernel.php в своем проекте:
-	> require "{КОРЕНЬ}/rivump/rivump.php"
+	> require "{КОРЕНЬ}/rivump/kernel.php"
 4. [Настроить PHPDebugbar](#debugbarsettings)
 
 <a name="mini-instructions"></a> 
@@ -52,8 +52,6 @@
 - Все классы находятся в папке `rivump/classes`
 - Все новые классы должны находиться под нэймспейсом `RiVump`
 - Создание и написание классов должно соответстововать стандарту `PSR-4`
-- После создания нового класса необходимо переиндексировать автолоад командой:
-	> composer dump-autoload -o
 
 <a name="debugbarsettings"></a>
 
@@ -86,6 +84,23 @@
 	?>
 	```	
 
+## Добавление отдельных файлов в автолоад
+1. Перейдите в `composer.json` и найдите поле `autoload`.
+2. Добавьте в массив `files` путь к нужному файлу.
+Пример:
+```json
+"autoload": {
+	"psr-4": {
+		/**/
+	},
+	"files": [
+		"path/to/file.php"
+	]
+}
+```
+3. Выполнить в консоли команду:
+	> composer dump-autoload -o
+
 <a name="documentation"></a> 
 
 # [Документация](#documentation)
@@ -93,14 +108,14 @@
 <a name="packagedoclinks"></a> 
 
 ## Ссылки на документацию к каждому пакету:
-- ### [Guzzle](https://docs.guzzlephp.org/en/stable/)
-- ### [Laravel Collections](https://docs.rularavel.com/docs/8.x/collections)
-- ### [Flysystem](https://flysystem.thephpleague.com/v2/docs/usage/filesystem-api/)
-- ### [Monolog](https://github.com/Seldaek/monolog)
-- ### [Symphony Cache](https://symfony.com/doc/current/components/cache.html)
-- ### [PHP Debugbar](http://phpdebugbar.com/docs/)
-- ### [PHPUnit](https://phpunit.readthedocs.io/ru/latest/index.html)
-- ### [var-dumper](https://symfony.com/doc/current/components/var_dumper/introduction.html)
+- ### [Guzzle](https://docs.guzzlephp.org/en/stable/) - HTTP-клиент
+- ### [Laravel Collections](https://docs.rularavel.com/docs/8.x/collections) - Работа с массива (коллекциями)
+- ### [Flysystem](https://flysystem.thephpleague.com/v2/docs/usage/filesystem-api/) - Работа с файловой системой
+- ### [Monolog](https://github.com/Seldaek/monolog) - Логирование по стандартам PSR
+- ### [Symphony Cache](https://symfony.com/doc/current/components/cache.html) - Работа с кешэм по стандартам PSR
+- ### [PHP Debugbar](http://phpdebugbar.com/docs/) - Удобный отладчик на клиенте
+- ### [PHPUnit](https://phpunit.readthedocs.io/ru/latest/index.html) - Библиотека для Unit-тестирования
+- ### [var-dumper](https://symfony.com/doc/current/components/var_dumper/introduction.html) - удобный вывод данных в бразуер
 
 <a name="packages"></a>
 
