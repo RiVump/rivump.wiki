@@ -19,21 +19,21 @@
 1. Скачайте и установите Composer глобально по [следующей ссылке](https://getcomposer.org/download/) (раздел *Windows Installer*)
 2. Откройте терминал в необходимой вам папке и установите проект:
 	- Если директория пуста:
-		> composer create-project alternativniy/composer-ilab .
+		> composer create-project rivump/rivump .
 
 	- Если директория имеет файлы:
 		1. Выполните команду:
-			> composer create-project alternativniy/composer-ilab
-		2. Скопируйте файлы с созданной папки **composer-ilab** в свою изначальную директорию
+			> composer create-project rivump/rivump
+		2. Скопируйте файлы с созданной папки **rivump** в свою изначальную директорию
 	
 	- Если у вас нет своего .gitingore выполните:
-		> composer create-project --no-scripts alternativniy/composer-ilab
+		> composer create-project --no-scripts rivump/rivump
 
-	- Если	у вас есть уже .gitingore, добавьте в него слудющие исключения:
+	- Если	у вас есть уже .gitingore, добавьте в него следующие исключения:
 		> /vendor/ <br />
 		> composer.lock
-3. Подключите autoload.php в своем проекте:
-	> require "{КОРЕНЬ}/vendor/autoload.php"
+3. Подключите kernel.php в своем проекте:
+	> require "{КОРЕНЬ}/rivump/rivump.php"
 4. [Настроить PHPDebugbar](#debugbarsettings)
 
 <a name="mini-instructions"></a> 
@@ -49,8 +49,8 @@
 <a name="workwithclasses"></a> 
 
 ## Работа с классами
-- Все классы находятся в папке `ilab/classes`
-- Все новые классы должны находиться под нэймспейсом `Ilab`
+- Все классы находятся в папке `rivump/classes`
+- Все новые классы должны находиться под нэймспейсом `RiVump`
 - Создание и написание классов должно соответстововать стандарту `PSR-4`
 - После создания нового класса необходимо переиндексировать автолоад командой:
 	> composer dump-autoload -o
@@ -59,7 +59,7 @@
 
 ## Настройка PHPDebugbar
 - Если вы работаете на Битриксе:
-	1. В `ilab\config\main.php` в поле `bitrix_users` добавить ID-пользователей для которых будет отображаться PHPDebugbar <br />
+	1. В `rivump\config\main.php` в поле `bitrix_users` добавить ID-пользователей для которых будет отображаться PHPDebugbar <br />
 	(*Если массив оставить пустым, то PHPDebugbar будет отображаться у всех админов*)
 	2. PHPDebugbar автоматически подключится для нужных пользователей
 
@@ -67,17 +67,24 @@
 	1. Необходимо в теге `<head>` вызвать
 		```php
 		<?php
-			use Ilab\Facade\Debugbar;
+			use RiVump\Facade\Debugbar;
 			Debugbar::start()
 		?>
 		```
 	2. В ***конце*** `<body>` вызвать
 		```php
 		<?php
-			use Ilab\Facade\Debugbar;
+			use RiVump\Facade\Debugbar;
 			Debugbar::render()
 		?>
 		```
+- Есть метод быстрой инициализации (Без header и footer):
+	```php
+	<?php
+		use RiVump\Facade\Debugbar;
+		Debugbar::fastInit()
+	?>
+	```	
 
 <a name="documentation"></a> 
 
