@@ -65,22 +65,19 @@
 	1. Необходимо в теге `<head>` вызвать
 		```php
 		<?php
-			use RiVump\Facade\Debugbar;
-			Debugbar::start()
+			RiVump\Facade\Debugbar::start();
 		?>
 		```
 	2. В ***конце*** `<body>` вызвать
 		```php
 		<?php
-			use RiVump\Facade\Debugbar;
-			Debugbar::render()
+			RiVump\Facade\Debugbar::render();
 		?>
 		```
 - Есть метод быстрой инициализации (Без header и footer):
 	```php
 	<?php
-		use RiVump\Facade\Debugbar;
-		Debugbar::fastInit()
+		RiVump\Facade\Debugbar::fastInit();
 	?>
 	```	
 
