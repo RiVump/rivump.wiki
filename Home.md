@@ -115,7 +115,7 @@
 - ### [Symphony Cache](https://symfony.com/doc/current/components/cache.html) - Работа с кешэм по стандартам PSR
 - ### [PHP Debugbar](http://phpdebugbar.com/docs/) - Удобный отладчик на клиенте
 - ### [PHPUnit](https://phpunit.readthedocs.io/ru/latest/index.html) - Библиотека для Unit-тестирования
-- ### [var-dumper](https://symfony.com/doc/current/components/var_dumper/introduction.html) - удобный вывод данных в бразуер
+- ### [var-dumper](https://symfony.com/doc/current/components/var_dumper/introduction.html) - Удобный вывод данных в бразуер
 
 <a name="packages"></a>
 
