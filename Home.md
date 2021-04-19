@@ -99,6 +99,7 @@
 - ### [Monolog](https://github.com/Seldaek/monolog)
 - ### [Symphony Cache](https://symfony.com/doc/current/components/cache.html)
 - ### [PHP Debugbar](http://phpdebugbar.com/docs/)
+- ### [PHPUnit](https://phpunit.readthedocs.io/ru/latest/index.html)
 - ### [var-dumper](https://symfony.com/doc/current/components/var_dumper/introduction.html)
 
 <a name="packages"></a>
@@ -108,14 +109,15 @@
 <a name="reqpackages"></a>
 
 ## Встроенные пакеты
-- <a href="/packages/guzzlehttp/guzzle">guzzlehttp/guzzle</a>
-- <a href="/packages/illuminate/collections">illuminate/collections</a></li>
-- <a href="/packages/league/flysystem">league/flysystem</a>
-- <a href="/packages/monolog/monolog">monolog/monolog</a>
-- <a href="/packages/symfony/cache">symfony/cache</a>
+- <a href="https://packagist.org/packages/guzzlehttp/guzzle">guzzlehttp/guzzle</a>
+- <a href="https://packagist.org/packages/illuminate/collections">illuminate/collections</a></li>
+- <a href="https://packagist.org/packages/league/flysystem">league/flysystem</a>
+- <a href="https://packagist.org/packages/monolog/monolog">monolog/monolog</a>
+- <a href="https://packagist.org/packages/symfony/cache">symfony/cache</a>
+- <a href="https://packagist.org/packages/phpunit/phpunit">phpunit/phpunit</a>
 
 <a name="devpackages"></a>
 
 ### Dev-пакеты
-- <a href="/packages/maximebf/debugbar">maximebf/debugbar</a>
-- <a href="/packages/symfony/var-dumper">symfony/var-dumper</a>
+- <a href="https://packagist.org/packages/maximebf/debugbar">maximebf/debugbar</a>
+- <a href="https://packagist.org/packages/symfony/var-dumper">symfony/var-dumper</a>
