@@ -34,6 +34,18 @@
 		> composer.lock
 3. Подключите kernel.php в своем проекте:
 	> require "{КОРЕНЬ}/rivump/kernel.php"
+
+	* Если вы на Битриксе добавляем следующий код в init.php:
+		```php
+		<?php
+			$eventManager = EventManager::getInstance();
+			$eventManager->addEventHandlerCompatible('main', 'onBeforeProlog', 'requireRivumpKernel');
+
+			function requireRivumpKernel() {
+				require_once($_SERVER['DOCUMENT_ROOT'].'/rivump/kernel.php');
+			}
+		?>
+		```
 4. [Настроить PHPDebugbar](#debugbarsettings)
 
 <a name="mini-instructions"></a> 
@@ -113,6 +125,7 @@
 - ### [PHP Debugbar](http://phpdebugbar.com/docs/) - Удобный отладчик на клиенте
 - ### [PHPUnit](https://phpunit.readthedocs.io/ru/latest/index.html) - Библиотека для Unit-тестирования
 - ### [VarDumper](https://symfony.com/doc/current/components/var_dumper/introduction.html) - Удобный вывод данных в бразуер
+- ### [Cron Scheduler](https://github.com/peppeocchi/php-cron-scheduler) - Планировщик задач PHP
 
 <a name="packages"></a>
 
@@ -127,6 +140,7 @@
 - <a href="https://packagist.org/packages/monolog/monolog">monolog/monolog</a>
 - <a href="https://packagist.org/packages/symfony/cache">symfony/cache</a>
 - <a href="https://packagist.org/packages/phpunit/phpunit">phpunit/phpunit</a>
+- <a href="https://packagist.org/packages/peppeocchi/php-cron-scheduler">peppeocchi/php-cron-scheduler</a>
 
 <a name="devpackages"></a>
 
